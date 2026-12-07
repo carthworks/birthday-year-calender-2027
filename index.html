@@ -40,7 +40,7 @@ h1,h2,h3{font-family:"Outfit",system-ui,sans-serif;font-weight:700;letter-spacin
 </style>
 <header class="nav"><div class="wrap">
 <a class="logo" href="#top">Ninaivu <span>2027</span></a>
-<nav><a href="#video">See it</a><a href="#months">Months</a><a href="#prices">Prices</a><a class="btn gold" href="https://forms.gle/WBzrMcfuh7hJHpNeA" target="_blank" rel="noopener">Order now</a></nav>
+<nav><a href="#video">See it</a><a href="#months">Months</a><a href="#prices">Prices</a><a href="#guide">Photo guide</a><a class="btn gold" href="https://forms.gle/NbD761H5mParmX1k8" target="_blank" rel="noopener">Order now</a></nav>
 </div></header>
 
 <style>
@@ -65,7 +65,7 @@ h1,h2,h3{font-family:"Outfit",system-ui,sans-serif;font-weight:700;letter-spacin
 <p>Amma's birthday. Your parents' wedding day. Your little one's first year. Every month of this calendar opens with the faces of the people born in it, so the days that matter never slip by again.</p>
 <p class="ta">அன்பானவர்களின் நாளை மறக்காமல் இருக்க</p>
 <div class="cta">
-<a class="btn gold" href="https://forms.gle/WBzrMcfuh7hJHpNeA" target="_blank" rel="noopener">Order your 2027 calendar</a>
+<a class="btn gold" href="https://forms.gle/NbD761H5mParmX1k8" target="_blank" rel="noopener">Order your 2027 calendar</a>
 <a class="btn ghost" href="#video">Watch the video</a>
 </div>
 <div class="count" aria-live="polite"><span>Early-bird prices end in</span><span id="cd"><b>–<small>days</small></b></span></div>
@@ -87,7 +87,7 @@ h1,h2,h3{font-family:"Outfit",system-ui,sans-serif;font-weight:700;letter-spacin
 <div class="spiral" aria-hidden="true"></div>
 <section class="band"><div class="wrap why">
 <div><strong>12</strong><h3>months of faces you love</h3><p>Each page carries the people whose birthday or anniversary falls in that month.</p></div>
-<div><strong>0</strong><h3>forgotten birthdays</h3><p>Every special day is circled, plus a free WhatsApp reminder the day before.</p></div>
+<div><strong>0</strong><h3>forgotten birthdays</h3><p>Every birthday and anniversary is circled and named right on the date.</p></div>
 <div><strong>365</strong><h3>days on their table</h3><p>A gift they look at every single day, not one that goes into a drawer.</p></div>
 </div></section>
 
@@ -107,7 +107,7 @@ video{width:100%;max-width:380px;aspect-ratio:9/16;border-radius:24px;background
 <h2>Flip through a real family's 2027.</h2>
 <p>This is the calendar we made for our own family. Yours is designed the same way, with your photos and your dates.</p>
 <ul><li>Sturdy spiral desk stand, 13 pages</li><li>A photo collage for every month</li><li>Birthdays and wedding days written right on the date</li><li>English, Tamil or both</li></ul>
-<a class="btn dark" href="https://forms.gle/WBzrMcfuh7hJHpNeA" target="_blank" rel="noopener">I want one like this</a>
+<a class="btn dark" href="https://forms.gle/NbD761H5mParmX1k8" target="_blank" rel="noopener">I want one like this</a>
 </div>
 <video src="assets/promo.mp4" poster="assets/video-poster.jpg" controls playsinline preload="metadata"></video>
 </div></section>
@@ -168,7 +168,46 @@ video{width:100%;max-width:380px;aspect-ratio:9/16;border-radius:24px;background
 <h2>Choose your calendar</h2>
 <p class="sub">Early-bird prices for orders placed by December 20.</p>
 <div class="grid" id="tiers"></div>
-<p class="note">Every order includes a PDF preview before printing and a free WhatsApp reminder before each special date.</p>
+<p class="note">Every order includes a PDF preview on WhatsApp before printing, with one free round of corrections.</p>
+</div></section>
+
+<style>
+.guide{background:light-dark(#F7E7D2,#2A1A1C)}
+.guide h2{font-size:clamp(34px,4.4vw,52px);text-align:center;margin:8px 0 10px}
+.guide .kick{text-align:center}
+.guide .sub{text-align:center;color:var(--soft);margin:0 0 32px}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-bottom:32px}
+.specs div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.specs strong{display:block;font:700 26px/1.15 "Outfit",sans-serif;color:var(--red);margin-bottom:8px}
+:root[data-theme=dark] .specs strong{color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .specs strong{color:var(--gold)}}
+.specs p{margin:0;color:var(--soft)}
+.faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.faq summary{cursor:pointer;font:700 18px/1.35 "Outfit",sans-serif;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;font-weight:600;color:var(--red);flex-shrink:0}
+:root[data-theme=dark] .faq summary::after{color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .faq summary::after{color:var(--gold)}}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:12px 0 0;color:var(--soft)}
+</style>
+<section class="guide band" id="guide"><div class="wrap">
+<div class="kick">Before you send your photos</div>
+<h2>How to share photos &amp; dates</h2>
+<p class="sub">Simple guidelines so every page prints crisp and bright.</p>
+<div class="specs">
+<div><strong>Up to 6 photos / month</strong><p>Plus 1–2 photos for the cover (max 74 total). For months without birthdays, share favourite family or travel photos.</p></div>
+<div><strong>Sharp &amp; clear (up to 10 MB)</strong><p>Original phone photos in JPG or PNG (at least 1000 px wide; 1500+ px for A3 wall). Avoid blurry forwards or cropped screenshots.</p></div>
+<div><strong>Easy month-wise sharing</strong><p>After you order, we send a ready Google Drive folder (Jan–Dec) or a simple WhatsApp checklist. Send in <b>HD</b> or as <b>Document</b>.</p></div>
+</div>
+<div class="faq">
+<details><summary>Do I need all photos ready before ordering?</summary><p>Not at all. Place your order first to lock in early-bird pricing—you can share your photos and dates over the next few days at your own pace.</p></details>
+<details><summary>How should I send birthdays &amp; anniversaries?</summary><p>Share them month-wise as <b>Date – Name – Event</b> (for example: <i>Mar 11 – Ananya – Birthday</i>, <i>Mar 25 – Amma &amp; Appa – Anniversary</i>). Let us know if you prefer English, Tamil, or both.</p></details>
+<details><summary>How do you match each face to the right name?</summary><p>Add a short caption or a one-line note when uploading (e.g., <i>Photo 1–2: Ananya, Photo 3: Appa</i>). Before printing, we always send a full PDF preview on WhatsApp so you can check every face and date.</p></details>
+<details><summary>Can I share photos on WhatsApp instead of Google Drive?</summary><p>Yes! Just tap the <b>HD</b> icon (or send photos as <b>Document</b>) on WhatsApp so they stay sharp in print—especially for A3 wall calendars.</p></details>
+<details><summary>What if a month has no birthdays or anniversaries?</summary><p>Share 1–6 favourite family, festival, or trip photos for that month—every page will still feel warm and personal.</p></details>
+</div>
 </div></section>
 
 <style>
@@ -182,7 +221,7 @@ footer{background:var(--red2);color:#F3D9C9;text-align:center;padding:28px 18px;
 <section class="final band"><div class="wrap box">
 <h2>This New Year, gift them a year of being remembered.</h2>
 <p>Fill the order form with names, dates and photos. We'll send your preview on WhatsApp.</p>
-<a class="btn dark" href="https://forms.gle/WBzrMcfuh7hJHpNeA" target="_blank" rel="noopener">Open the order form</a>
+<a class="btn dark" href="https://forms.gle/NbD761H5mParmX1k8" target="_blank" rel="noopener">Open the order form</a>
 <p>Questions? <a class="wa" href="https://wa.me/919486772206" target="_blank" rel="noopener">WhatsApp +91 94867 72206</a></p>
 </div></section>
 <footer>Ninaivu 2027 · Personalised birthday &amp; anniversary calendars · Chennai · +91 94867 72206</footer>
@@ -190,7 +229,7 @@ footer{background:var(--red2);color:#F3D9C9;text-align:center;padding:28px 18px;
 
 <script>
 {
-const FORM='https://forms.gle/WBzrMcfuh7hJHpNeA';
+const FORM='https://forms.gle/NbD761H5mParmX1k8';
 const tiers=[
  {n:'Digital PDF',p:'₹249',d:'Print-ready file + phone wallpapers for every month.'},
  {n:'Basic Desk',p:'₹499',d:'13-page spiral desk calendar with a photo collage each month.',b:'Most popular',hot:1},
